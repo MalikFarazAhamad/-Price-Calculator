@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME 🏡</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f6fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ======== Navbar ======== */
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #e9f1ff;
+      padding: 10px 0;
+      border-bottom: 2px solid #0d6efd;
+    }
+    .navbar a {
+      text-decoration: none;
+      color: #0d6efd;
+      font-weight: 600;
+      margin: 5px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    .navbar a:hover {
+      background: #0d6efd;
+      color: white;
+    }
+    .navbar a.active {
+      background: #0d6efd;
+      color: white;
+    }
+
+    h1 {
+      text-align: center;
+      color: #c0392b;
+      margin-bottom: 40px;
+      margin-top: 30px;
+      font-size: 2em;
+      letter-spacing: 1px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1400px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .service-column {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-column:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .letter {
+      font-size: 1.4em;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 6px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    ul li a {
+      text-decoration: none;
+      color: #34495e;
+      font-size: 0.95em;
+      transition: color 0.25s ease, padding-left 0.25s ease;
+      display: inline-block;
+    }
+
+    ul li a:hover {
+      color: #e74c3c;
+      padding-left: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+   <h1>HOME page</h1>
+  <div class="navbar">
+    <a href="index.html" class="active">HOME</a>
+    <a href="a.html">A</a>
+    <a href="b.html">B</a>
+    <a href="c.html">C</a>
+    <a href="d.html">D</a>
+    <a href="e.html">E</a>
+    <a href="f.html">F</a>
+    <a href="g.html">G</a>
+    <a href="h.html">H</a>
+    <a href="i.html">I</a>
+    <a href="j.html">J</a>
+    <a href="k.html">K</a>
+    <a href="l.html">L</a>
+    <a href="m.html">M</a>
+    <a href="n.html">N</a>
+    <a href="o.html">O</a>
+    <a href="p.html">P</a>
+    <a href="q.html">Q</a>
+    <a href="r.html">R</a>
+    <a href="s.html">S</a>
+    <a href="t.html">T</a>
+    <a href="u.html">U</a>
+    <a href="v.html">V</a>
+    <a href="w.html">W</a>
+    <a href="x.html">X</a>
+    <a href="y.html">Y</a>
+    <a href="z.html">Z</a>
+  </div>
+
+  <h1>A–Z Printing Services</h1>
+
+  <!-- ===== SERVICES GRID ===== -->
+  <div class="services-grid">
+    
+    <div class="service-column">
+      <div class="letter">A</div>
+      <ul>
+        <li><a href="#">A-Boards</a></li>
+        <li><a href="#">Advertising Sign Printing</a></li>
+        <li><a href="#">Aluminium Sign Printing</a></li>
+        <li><a href="#">Appointment Cards Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">B</div>
+      <ul>
+        <li><a href="#">Backdrop Printing</a></li>
+        <li><a href="#">Booklet Printing</a></li>
+        <li><a href="#">Bookmark Printing</a></li>
+        <li><a href="#">Brochures</a></li>
+        <li><a href="#">Business Cards Printing</a></li>
+        <li><a href="#">Business Stationery</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">C</div>
+      <ul>
+        <li><a href="#">C-Cap Printing</a></li>
+        <li><a href="#">Compliment Slip Printing</a></li>
+        <li><a href="#">Corner Board Printing</a></li>
+        <li><a href="#">Coaster Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">D</div>
+      <ul>
+        <li><a href="#">Design Services</a></li>
+        <li><a href="#">Desk Calendar Printing</a></li>
+        <li><a href="#">Di-bond Sign Printing</a></li>
+        <li><a href="#">DTF Printing London</a></li>
+        <li><a href="#">Door Name Plates</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">E</div>
+      <ul>
+        <li><a href="#">Envelopes Printing</a></li>
+        <li><a href="#">Exhibition Stand</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">F</div>
+      <ul>
+        <li><a href="#">Fabric Printing</a></li>
+        <li><a href="#">Flags Printing</a></li>
+        <li><a href="#">Floor Sticker Printing</a></li>
+        <li><a href="#">Flyer & Leaflet Printing</a></li>
+        <li><a href="#">Foamex Signs Printing</a></li>
+        <li><a href="#">Folded Flyers & Leaflets</a></li>
+        <li><a href="#">Fridge Magnet Printing</a></li>
+        <li><a href="#">Funeral Booklets</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">G</div>
+      <ul>
+        <li><a href="#">Garment Printing</a></li>
+        <li><a href="#">Greeting Card Printing</a></li>
+        <li><a href="#">General Document Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">H</div>
+      <ul>
+        <li><a href="#">Hi-vis Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">I</div>
+      <ul>
+        <li><a href="#">ID Cards Printing</a></li>
+        <li><a href="#">Invitations Printing</a></li>
+        <li><a href="#">Invoice Books</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">J</div>
+      <ul>
+        <li><a href="#">Jersey Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">K</div>
+      <ul>
+        <li><a href="#">Keyring Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">L</div>
+      <ul>
+        <li><a href="#">Labels Sticker Printing</a></li>
+        <li><a href="#">Lanyard Printing</a></li>
+        <li><a href="#">Leaflet Printing</a></li>
+        <li><a href="#">Letterhead Printing</a></li>
+        <li><a href="#">Loyalty Cards Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">M</div>
+      <ul>
+        <li><a href="#">Magnetic Signs Printing</a></li>
+        <li><a href="#">Mesh Banner Printing</a></li>
+        <li><a href="#">Mouse Pad Printing</a></li>
+        <li><a href="#">Mug Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">N</div>
+      <ul>
+        <li><a href="#">NCR Pads Printing</a></li>
+        <li><a href="#">Newsletter Printing</a></li>
+        <li><a href="#">Notebook Printing</a></li>
+        <li><a href="#">Notepad Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">O</div>
+      <ul>
+        <li><a href="#">Order of Service Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">P</div>
+      <ul>
+        <li><a href="#">Pavement Stand</a></li>
+        <li><a href="#">Photo Calendar Printing</a></li>
+        <li><a href="#">Place Cards Printing</a></li>
+        <li><a href="#">Postcards Printing</a></li>
+        <li><a href="#">Poster Printing</a></li>
+        <li><a href="#">Presentation Folder Printing</a></li>
+        <li><a href="#">Projection Box</a></li>
+        <li><a href="#">Promotional Products</a></li>
+        <li><a href="#">PVC Banner Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">R</div>
+      <ul>
+        <li><a href="#">Roller Banner Printing</a></li>
+        <li><a href="#">Rubber Stamps</a></li>
+        <li><a href="#">Restaurant Menu Printing</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">S</div>
+      <ul>
+        <li><a href="#">Scaffolding Banner</a></li>
+        <li><a href="#">Seating Plan Printing</a></li>
+        <li><a href="#">Selfie Frames</a></li>
+        <li><a href="#">Signage Boards</a></li>
+        <li><a href="#">Spiral Binding</a></li>
+        <li><a href="#">Stationery Printing</a></li>
+        <li><a href="#">Sticker Printing</a></li>
+        <li><a href="#">Swing Tags</a></li>
+        <li><a href="#">Screen Printing</a></li>
+        <li><a href="#">Sail Flags</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">T</div>
+      <ul>
+        <li><a href="#">T-Shirt Printing</a></li>
+        <li><a href="#">Table Cover</a></li>
+        <li><a href="#">Table Talkers</a></li>
+        <li><a href="#">Tickets</a></li>
+        <li><a href="#">Tote Bags</a></li>
+        <li><a href="#">Trade Show Displays</a></li>
+        <li><a href="#">Transparent Stickers</a></li>
+        <li><a href="#">T-Shirt Vinyl Lettering</a></li>
+        <li><a href="#">Teardrop Flags</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">V</div>
+      <ul>
+        <li><a href="#">Vinyl Lettering</a></li>
+        <li><a href="#">Vinyl Print</a></li>
+        <li><a href="#">Vinyl Die Cut Sticker</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">W</div>
+      <ul>
+        <li><a href="#">Wall Calendars</a></li>
+        <li><a href="#">Wall Stickers</a></li>
+        <li><a href="#">Wedding Stationery</a></li>
+        <li><a href="#">Welcome Board Printing</a></li>
+        <li><a href="#">Window Graphics</a></li>
+        <li><a href="#">Window Stickers</a></li>
+        <li><a href="#">Wristbands</a></li>
+        <li><a href="#">Window Lettering</a></li>
+        <li><a href="#">Wedding Boards</a></li>
+      </ul>
+    </div>
+
+    <div class="service-column">
+      <div class="letter">X</div>
+      <ul>
+        <li><a href="#">X-Stand Printing</a></li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

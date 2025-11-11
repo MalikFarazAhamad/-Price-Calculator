@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P – Product Price Calculator</title>
+
+<style>
+/* ======== Global Styles ======== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f6fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ======== Header ======== */
+h1 {
+  text-align: center;
+  background: #0d6efd;
+  color: white;
+  padding: 15px 0;
+  margin: 0;
+  font-size: 24px;
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #e9f1ff;
+  padding: 10px 0;
+  border-bottom: 2px solid #0d6efd;
+}
+.navbar a {
+  text-decoration: none;
+  color: #0d6efd;
+  font-weight: 600;
+  margin: 5px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+.navbar a:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+/* ======== Main Layout ======== */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ======== Product List ======== */
+.product-list {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.product-list h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7faff;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border-left: 5px solid #0d6efd;
+  transition: all 0.3s ease;
+}
+.product-item:hover {
+  background: #eaf3ff;
+  transform: translateX(3px);
+}
+.edit-btn {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.edit-btn:hover {
+  background: #084db1;
+  transform: scale(1.05);
+}
+
+/* ======== Calculator ======== */
+.calculator {
+  flex: 0.8;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.calculator h2 {
+  color: #0d6efd;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.calculator label {
+  display: block;
+  font-weight: 600;
+  margin-top: 10px;
+}
+.calculator select, .calculator input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+.calculator button {
+  width: 100%;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.calculator button:hover {
+  background: #084db1;
+}
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: center;
+}
+.error {
+  color: red;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>P – Product Price Calculator</h1>
+
+<!-- ======== NAVBAR ======== -->
+<div class="navbar">
+ <a href="index.html" class="active">HOME</a>
+  <a href="a.html">A</a>
+  <a href="b.html">B</a>
+  <a href="c.html">C</a>
+  <a href="d.html">D</a>
+  <a href="e.html">E</a>
+  <a href="f.html">F</a>
+  <a href="g.html">G</a>
+  <a href="h.html">H</a>
+  <a href="i.html">I</a>
+  <a href="j.html">J</a>
+  <a href="k.html">K</a>
+  <a href="l.html">L</a>
+  <a href="m.html">M</a>
+  <a href="n.html">N</a>
+  <a href="o.html">O</a>
+  <a href="p.html" style="background:#0d6efd;color:white;">P</a>
+  <a href="q.html">Q</a>
+  <a href="r.html">R</a>
+  <a href="s.html">S</a>
+  <a href="t.html">T</a>
+  <a href="u.html">U</a>
+  <a href="v.html">V</a>
+  <a href="w.html">W</a>
+  <a href="x.html">X</a>
+  <a href="y.html">Y</a>
+  <a href="z.html">Z</a>
+</div>
+
+<!-- ======== MAIN CONTENT ======== -->
+<div class="container">
+
+  <!-- Left: Product List -->
+  <div class="product-list">
+    <h3>Available Products (P)</h3>
+
+    <div class="product-item" data-name="Pavement Stand" data-price="50">
+      <span>Pavement Stand - $<span class="price">50</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Photo Calendar Printing" data-price="35">
+      <span>Photo Calendar Printing - $<span class="price">35</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Place Cards Printing" data-price="25">
+      <span>Place Cards Printing - $<span class="price">25</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Postcards Printing" data-price="20">
+      <span>Postcards Printing - $<span class="price">20</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Poster Printing" data-price="30">
+      <span>Poster Printing - $<span class="price">30</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Presentation Folder Printing" data-price="40">
+      <span>Presentation Folder Printing - $<span class="price">40</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Projection Box" data-price="45">
+      <span>Projection Box - $<span class="price">45</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="Promotional Products" data-price="55">
+      <span>Promotional Products - $<span class="price">55</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+    <div class="product-item" data-name="PVC Banner Printing" data-price="60">
+      <span>PVC Banner Printing - $<span class="price">60</span></span>
+      <button class="edit-btn">Edit Price</button>
+    </div>
+
+  </div>
+
+  <!-- Right: Calculator -->
+  <div class="calculator">
+    <h2>🛒 Calculator</h2>
+
+    <label for="productSelect">Select Product:</label>
+    <select id="productSelect">
+      <option value="Pavement Stand">Pavement Stand</option>
+      <option value="Photo Calendar Printing">Photo Calendar Printing</option>
+      <option value="Place Cards Printing">Place Cards Printing</option>
+      <option value="Postcards Printing">Postcards Printing</option>
+      <option value="Poster Printing">Poster Printing</option>
+      <option value="Presentation Folder Printing">Presentation Folder Printing</option>
+      <option value="Projection Box">Projection Box</option>
+      <option value="Promotional Products">Promotional Products</option>
+      <option value="PVC Banner Printing">PVC Banner Printing</option>
+    </select>
+
+    <label for="quantity">Enter Quantity:</label>
+    <input type="number" id="quantity" placeholder="Enter quantity" min="1">
+
+    <button id="calculate">Calculate Total</button>
+    <p id="total"></p>
+  </div>
+</div>
+
+<!-- ======== JAVASCRIPT ======== -->
+<script>
+const savedPrices = JSON.parse(localStorage.getItem('prices_p')) || {};
+const productItems = document.querySelectorAll('.product-item');
+
+// Initialize product prices
+productItems.forEach(item => {
+  const name = item.dataset.name;
+  const defaultPrice = parseFloat(item.dataset.price);
+  if (!savedPrices[name]) savedPrices[name] = defaultPrice;
+  item.querySelector('.price').textContent = savedPrices[name];
+});
+localStorage.setItem('prices_p', JSON.stringify(savedPrices));
+
+// Edit button event
+document.querySelectorAll('.edit-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    const item = e.target.closest('.product-item');
+    const name = item.dataset.name;
+    const current = savedPrices[name];
+    const newPrice = prompt(`Enter new price for "${name}":`, current);
+    if (newPrice && !isNaN(newPrice) && newPrice > 0) {
+      savedPrices[name] = parseFloat(newPrice);
+      item.querySelector('.price').textContent = newPrice;
+      localStorage.setItem('prices_p', JSON.stringify(savedPrices));
+      alert(`✅ Price updated for "${name}"`);
+    }
+  });
+});
+
+// Calculate total price
+document.getElementById('calculate').addEventListener('click', () => {
+  const product = document.getElementById('productSelect').value;
+  const qty = Number(document.getElementById('quantity').value);
+  const totalDisplay = document.getElementById('total');
+
+  if (!qty || qty <= 0) {
+    totalDisplay.textContent = '❌ Enter a valid quantity.';
+    totalDisplay.className = 'error';
+    return;
+  }
+
+  const total = savedPrices[product] * qty;
+  totalDisplay.textContent = `✅ Total Price for ${qty} ${product}: $${total.toFixed(2)}`;
+  totalDisplay.className = 'success';
+});
+</script>
+
+</body>
+</html>
